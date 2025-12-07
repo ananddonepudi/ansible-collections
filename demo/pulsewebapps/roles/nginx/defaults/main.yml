@@ -1,0 +1,5 @@
+nginx_package: nginx
+nginx_service: nginx
+web_root: /var/www/html
+index_file: index.html
+custom_message: "Welcome to NGINX deployed via Ansible Collection!"

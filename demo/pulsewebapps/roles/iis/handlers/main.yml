@@ -1,0 +1,4 @@
+- name: restart iis
+  win_service:
+    name: W3Svc
+    state: restarted

@@ -1,0 +1,5 @@
+iis_feature: Web-Server
+iis_service: W3Svc
+web_root: C:\inetpub\wwwroot
+index_file: index.html
+custom_message: "Welcome to IIS deployed via Ansible Collection!"

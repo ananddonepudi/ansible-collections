@@ -1,0 +1,10 @@
+- name: Install IIS Feature
+  win_feature:
+    name: "{{ iis_feature }}"
+    state: present
+    include_management_tools: yes
+
+- name: Create index file
+  win_copy:
+    dest: "{{ web_root }}\\{{ index_file }}"
+    content: "{{ custom_message }}"

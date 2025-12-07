@@ -1,0 +1,17 @@
+namespace: ananddonepudi
+name: pulsewebapps
+version: 1.0.0
+readme: README.md
+authors:
+  - "Anand Donepudi"
+description: "Sample collection with nginx and iis roles"
+license: MIT
+license_file: ''
+tags: ['web', 'nginx', 'iis']
+
+repository: "https://github.com/ananddonepudi/pulsewebapps"
+homepage: "https://github.com/ananddonepudi/pulsewebapps"
+issues: "https://github.com/ananddonepudi/pulsewebapps/issues"
+
+dependencies: {}
+

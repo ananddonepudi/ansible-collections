@@ -1,0 +1,15 @@
+- name: Install NGINX
+  package:
+    name: "{{ nginx_package }}"
+    state: present
+
+- name: Start and enable NGINX
+  service:
+    name: "{{ nginx_service }}"
+    state: started
+    enabled: yes
+
+- name: Deploy index page
+  copy:
+    dest: "{{ web_root }}/{{ index_file }}"
+    content: "{{ custom_message }}"
